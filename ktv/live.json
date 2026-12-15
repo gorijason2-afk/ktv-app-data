@@ -1,8 +1,8 @@
 {
-    "version": 2,
-    "sha256": "4e1c2c68af85924dc5f1af5f3ab3c66e22ce818e10b466372c8d2b4798f31fba",
-    "signature": "ed25519:5/+iQqZOySWC5MgxVwDSYiwYieummhFGVnBIo7fFcuzzOvbraSkMsFs/vS54pmfvpzP/sKJYSfqJQWXwQHQZBQ==",
-    "bytes": 656,
-    "published_at": "2026-11-09T16:21:11+00:00",
-    "url": "https://cdn.jsdelivr.net/gh/gorijason2-afk/ktv-app-data@b979164/ktv/v2.json"
+    "version": 3,
+    "sha256": "f2beacb11e0311ce4083b90a3fa6ce52dd8eca5c3b7a769cd9d30df15160c61f",
+    "signature": "ed25519:KSa/PtBqoJVNjqefmht/Z0VEWH3vnh7LNl6c0Qyg6FAM0MS25sD4NIlEwCRxgh0EKzlkNFaPIL+EniOBsItpAg==",
+    "bytes": 722,
+    "published_at": "2026-12-15T17:26:45+00:00",
+    "url": "https://cdn.jsdelivr.net/gh/gorijason2-afk/ktv-app-data@a968f4c/ktv/v3.json"
 }
