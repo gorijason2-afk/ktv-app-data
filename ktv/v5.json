@@ -1,0 +1,32 @@
+{
+    "schema": 1,
+    "type": "ktv_config",
+    "app": "ktv",
+    "version": 5,
+    "generated_at": "2026-12-16T12:47:50+00:00",
+    "config": {
+        "min_android_build": 0,
+        "update_url_android": "https://play.google.com/store/apps/details?id=sports.kriratv.app",
+        "maintenance": false,
+        "maintenance_en": "",
+        "notice_enabled": false,
+        "notice_key": "",
+        "notice_en": "",
+        "notice_url": "",
+        "promo_enabled": false,
+        "promo_key": "",
+        "promo_title_en": "",
+        "promo_body_en": "",
+        "promo_button_en": "",
+        "promo_url": "",
+        "rating_enabled": true,
+        "app_open_gap_min": 5,
+        "interstitial_gap_min": 2,
+        "app_open_gap_sec": 30,
+        "interstitial_gap_sec": 20,
+        "ads_banner_top": true,
+        "native_first": 1,
+        "native_every": 2,
+        "news_native_every": 3
+    }
+}
